@@ -37,18 +37,18 @@ Before running this project, make sure you have:
    # First request (no cache)
     time curl -s http://127.0.0.1:8000/api/books/
 Expected output example
-{"cached":false,"time_taken_seconds":0.0051,"books":[]}
-real    0m0.026s
-user    0m0.008s
-sys     0m0.009s
+
+          real    0m0.026s
+          user    0m0.008s
+          sys     0m0.009s
 
 
   # Second request (cached)
     time curl -s http://127.0.0.1:8000/api/books/
-Expected output example:
-{"cached":true,"time_taken_seconds":0.0012,"books":[]}
-real    0m0.014s
-user    0m0.006s
-sys     0m0.007s
+Expected output example
+
+                    real    0m0.014s
+                    user    0m0.006s
+                    sys     0m0.007s
 
 You should see first request slower, second request very fast.
