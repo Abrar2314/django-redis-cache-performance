@@ -37,9 +37,9 @@ Before running this project, make sure you have:
 
 # Test again with curl:
    # First request (no cache)
-    time curl -s http://127.0.0.1:8000/api/quotes/
+    time curl -s http://127.0.0.1:8000/api/books/
 
   # Second request (cached)
-    time curl -s http://127.0.0.1:8000/api/quotes/
+    time curl -s http://127.0.0.1:8000/api/books/
 
 You should see first request slower, second request very fast.
